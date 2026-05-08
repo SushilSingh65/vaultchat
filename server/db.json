@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "id": "22336",
+      "name": "dealer",
+      "password": "$2a$12$XVQ/LspSfoWo4WcpNmAV5O5sE6.ATDU1BkK.sYpArRg50mFTEPy6.",
+      "contacts": [],
+      "createdAt": 1778228474021
+    },
+    {
+      "id": "56777",
+      "name": "dealer",
+      "password": "$2a$12$BtIrfOTPGNKjJMGNOOc1q.NqR93ByyAqOdnHDJBPU3klN0rCk6/fy",
+      "contacts": [],
+      "createdAt": 1778228490253
+    }
+  ],
+  "messages": [],
+  "rooms": [
+    {
+      "code": "ST9EWLQB",
+      "hostName": "KOKO",
+      "createdAt": 1778226412,
+      "expiresAt": 1778312812,
+      "active": false
+    },
+    {
+      "code": "AH7LFUFR",
+      "hostName": "host",
+      "createdAt": 1778227479,
+      "expiresAt": 1778313879,
+      "active": false
+    },
+    {
+      "code": "SDBZ4KK8",
+      "hostName": "AH7LFUFR",
+      "createdAt": 1778227600,
+      "expiresAt": 1778314000,
+      "active": false
+    },
+    {
+      "code": "2NVPDB5W",
+      "hostName": "HOST",
+      "createdAt": 1778227967,
+      "expiresAt": 1778314367,
+      "active": false
+    },
+    {
+      "code": "4NH2SSSB",
+      "hostName": "host",
+      "createdAt": 1778228348,
+      "expiresAt": 1778314748,
+      "active": false
+    }
+  ]
+}
